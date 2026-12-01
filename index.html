@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- For Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Box Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a href="#" class="navbar-brand">Shantosh Kshetri</a>
+
+        <!-- Navbar Toggler for mobile screens -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Navbar Menu (links) -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+       <!-- Home -->
+       <section class="home" id="home">
+        <div class="container">
+            <div class="row d-flex flex-column flex-lg-row align-items-center">
+    
+                <!-- Social icons-->
+                  <div class="col-lg-2 order-3 order-lg-1 d-none d-lg-flex justify-content-start">
+                    <div class="social-lg d-flex flex-column align-items-start gap-3">
+                        <a href="https://github.com/shantosh123" target="_blank"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/shantosh-kshetri-015b171b6/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                        <a href="https://www.instagram.com/shantosh_/" target="_blank"><i class='bx bxl-instagram'></i></a>
+                    </div>
+                  </div>
+
+    
+                <!-- Details + Social -->
+                <div class="col-lg-6 order-2 order-lg-2 text-center text-lg-start home-text">
+                    <span>Hello, I'm</span>
+                    <h1>Shantosh Kshetri</h1>
+                    <h2>Test Automation Engineer</h2>
+                    <p>“The goal of a tester is not to find bugs, it's to validate <br> that the software meets the requirements" - Rex Black</p>
+                    <p>An Aspiring Tester</p>
+    
+                    <!-- Social for small screens -->
+                    <div class="social-sm mt-3 mb-2 d-block d-lg-none">
+                        <a href="https://github.com/shantosh123" target="_blank"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/shantosh-kshetri-015b171b6/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                        <a href="https://www.instagram.com/shantosh_/" target="_blank"><i class='bx bxl-instagram'></i></a>
+                    </div>
+    
+                    <!-- Contact button -->
+                    <a href="#contact" class="btn btn-primary mt-2">Contact Me</a>
+                </div>
+    
+                <!-- Image -->
+<div class="col-lg-4 order-1 order-lg-3 text-center mb-4 mb-lg-0 home-img">
+  <div class="oval-wrapper">
+      <img src="images/shantosh.jpeg" alt="Shantosh Kshetri">
+  </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+    
+    
+    
+ <!-- Home ends -->
+
+
+    <!-- About  starts-->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="heading text-center mb-5">
+                <h2>About Me</h2>
+                <span>Introduction</span>
+            </div>
+    
+            <div class="row align-items-center flex-lg-row flex-column">
+                <!-- Image -->
+                <div class="col-lg-6 text-center mb-4 mb-lg-0 about-img">
+                    <img src="images/profile.jpeg" alt="Shantosh Profile" class="img-fluid rounded">
+                </div>
+    
+                <!-- Text -->
+                <div class="col-lg-6 about-text">
+                    <p>
+                      Experienced and dedicated Software Tester with strong expertise in 
+                      test automation, using diffrent tools like Robot Framework and Python for UI testing in diffrent project.
+                       Skilled in API testing (Postman) and mobile testing (Appium). Solid understanding 
+                       of manual testing, SDLC, and STLC. Known for delivering high-quality, reliable 
+                       solutions with attention to detail and a passion for software quality. 
+                      Actively seeking opportunities to contribute to innovative testing initiatives.
+                    </p>
+    
+                    <div class="information mb-3">
+                        <!-- Box 1 -->
+                        <div class="info-box mb-2 d-flex align-items-center">
+                            <i class='bx bxs-user me-2'></i>
+                            <span>Shantosh Kshetri</span>
+                        </div>
+                        <!-- Box 2 -->
+                        <div class="info-box mb-2 d-flex align-items-center">
+                            <i class='bx bxs-phone me-2'></i>
+                            <span>+358-442438778</span>
+                        </div>
+                        <!-- Box 3 -->
+                        <div class="info-box mb-2 d-flex align-items-center">
+                            <i class='bx bxs-envelope me-2'></i>
+                            <a class="email" href="#contact"><span>kshetrishantosh@gmail.com</span></a>
+                        </div>
+                    </div>
+    
+                    <a href="docs/Shantosh Kshetri Resume.docx" class="btn btn-primary">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- About  section ends -->
+
+
+     
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="heading text-center mb-5">
+          <h2>Skills</h2>
+          <span>What I work with</span>
+        </div>
+
+        <div class="bento">
+          <!-- Core focus -->
+          <div class="bento-card bento-core">
+            <div class="bento-head"><i class='bx bx-chip'></i><h4>Core focus: Embedded &amp; IoT testing</h4></div>
+            <p>Testing smart locker hardware and firmware from the board level up to the cloud.</p>
+            <div class="chips">
+              <span>ESP32-S3</span><span>nRF9160</span><span>STM32</span>
+              <span>Serial / UART log analysis</span><span>Firmware debugging</span><span>Cellular (LTE-M / NB-IoT)</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div class="bento-head"><i class='bx bx-bot'></i><h4>Test automation</h4></div>
+            <div class="chips">
+              <span>Robot Framework</span><span>Python</span><span>Selenium</span><span>Appium</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div class="bento-head"><i class='bx bxs-thermometer'></i><h4>Hardware validation</h4></div>
+            <div class="chips">
+              <span>Environmental chamber</span><span>Thermal cycling</span><span>Damp heat</span><span>EMC testing</span><span>Power consumption</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div class="bento-head"><i class='bx bx-transfer-alt'></i><h4>API &amp; backend</h4></div>
+            <div class="chips">
+              <span>Postman</span><span>REST APIs</span><span>Integration testing</span><span>MySQL</span><span>PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div class="bento-head"><i class='bx bx-git-branch'></i><h4>DevOps &amp; tools</h4></div>
+            <div class="chips">
+              <span>Git &amp; GitHub</span><span>Jenkins</span><span>CI/CD</span><span>VS Code</span><span>Tera Term</span>
+            </div>
+          </div>
+
+          <div class="bento-card bento-wide">
+            <div class="bento-head"><i class='bx bx-list-check'></i><h4>QA process &amp; test management</h4></div>
+            <div class="chips">
+              <span>Manual testing</span><span>Test design</span><span>SDLC / STLC</span><span>Agile / Scrum</span>
+              <span>Testiny</span><span>Plane</span><span>Azure DevOps</span>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div class="bento-head"><i class='bx bx-code-alt'></i><h4>Web basics</h4></div>
+            <div class="chips">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- Experience Section -->
+<section class="experience" id="experience">
+    <div class="heading text-center">
+      <h2>Experiences</h2>
+      <span>My Experiences</span>
+    </div>
+  
+    <div class="experience-grid">
+      <!-- Punta Oy -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <i class='bx bx-chip'></i>
+            <h3>Test Engineer</h3>
+            <p>Punta Oy, Valimotie 13, Helsinki, Finland</p>
+            <small>March 2026 - Present</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>- Hardware &amp; firmware testing of smart lockers (ESP32-S3, nRF9160, STM32)</li>
+              <li>- Environmental chamber &amp; EMC testing</li>
+              <li>- Backend &amp; API integration testing</li>
+              <li>- Test automation with Robot Framework</li>
+              <li>- Test cases in Testiny, issue tracking in Plane</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flip Card -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/redcross-logo.png" alt="Finnish-redcross Logo" class="company-logo" />
+            
+            <h3>Software Test Engineer </h3>
+            <p>Suomen Punainen Risti,  Finland</p>
+            <small>April 2024 - Present</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>- GitHub and Git for collaboration</li>
+              <li>- Task management via Teams and Azure</li>
+              <li>- Design, execute, and document testing procedures </li>
+              <li>- Conduct manual and automated testing  </li>
+              <li>- Perform UI testing </li>
+              <li>- API testing </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/redcross-logo.png" alt="Finnish-redcross Logo" class="company-logo" />
+            
+            <h3>Software Tester, Trainee </h3>
+            <p>Suomen Punainen Risti,  Finland</p>
+            <small>January 2024 - April 2024</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>- GitHub and Git for collaboration</li>
+              <li>- Task management via Teams and Azure</li>
+              <li>- Design, execute, and document testing procedures </li>
+              <li>- Conduct manual and automated testing  </li>
+              <li>- Perform UI testing </li>
+              <li>- API testing </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/hamk-logo.png" alt="HAMK Logo" class="company-logo" />
+            
+            <h3>Software Developer/Software Tester </h3>
+            <p>Häme University of Applied Sciences, Finland</p>
+            <small>April 2023 - July 2023</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>- GitHub and Git for collaboration</li>
+              <li>- Task management via Teams</li>
+              <li>- Develop, research, and test WordPress plugins</li>
+              <li>- UI,E2E,Integration testing </li>
+              <li>- API testing </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/vtf-logo.png" alt="VTF Logo" class="company-logo" />
+            <i class='bx bx-code-alt'></i>
+            <h3>Frontend Web Developer,   <br>  Intern </h3>
+            <p>VT.Foundation,  USA</p>
+            <small>Aug 2022 - Nov 2022</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>- GitHub and Git for collaboration</li>
+              <li>- Task management via Asana</li>
+              <li>- Frontend dev with HTML, CSS, JS, React</li>
+              <li>- UI Testing using Robot Framework and python</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Repeat for other experiences -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/Lidl-logo.png" alt="Lidl Logo" class="company-logo" />
+            <i class='bx bxs-factory'></i>
+            <h3>Logistic Worker</h3>
+            <p>Lidl Suomi Ky, Finland</p>
+            <small>Aug 2017 - Dec 2020</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Planned warehouses for efficiency</li>
+              <li>Executed logistics plans</li>
+              <li>Maintained shipping quality</li>
+              <li>Used warehouse tools safely</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/Comfort-logo.png" alt="comfort Logo" class="company-logo" />
+            <i class='bx bxs-wine'></i>
+            <h3>Bar Team Member</h3>
+            <p>Comfort Family Oy, Finland</p>
+            <small>Feb 2014 - Aug 2017</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Served beverages efficiently</li>
+              <li>Managed stock & cleanliness</li>
+              <li>High-pressure customer service</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <i class='bx bxs-user-account'></i>
+            <h3>Accounts Manager</h3>
+            <p>Yeti Traders, Nepal</p>
+            <small>Feb 2010 - Jun 2013</small>
+          </div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Managed payroll & finances</li>
+              <li>Prepared monthly reports</li>
+              <li>Interdepartmental coordination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+  
+      
+<!-- Experiences ends -->
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="heading">
+            <h2>Contact</h2>
+            <span>Connect Me</span>
+        </div>
+        <div class="contact-form">
+            <form action="https://formsubmit.co/7c599d1c1b48d9a9fec59baa9c71dbed" method="POST">
+                
+                <!-- Honeypot -->
+          <input type="text" name="_honey" style="display: none;">
+
+          <!-- Disable Captcha -->
+          <input type="hidden" name="_captcha" value="false">
+
+          <input type="hidden" name="_next" value="https://shantosh123.github.io/kshetrishantosh_profile/success.html" >
+                <input name="name" type="text" placeholder="Your Name" required>
+                <input name="email" type="email" name="" id="" placeholder="Your Email" required>
+                <textarea name="message"  placeholder="Write Message Here..." required></textarea>
+                <input type="submit" value="Send" class="send-button">
+            </form>
+        </div>
+        <div class="backtotop">
+            <a href="#navbarNav"><i class='bx bxs-upvote' ></i>
+             <span>Top</span></a>
+        </div>
+    </section>
+
+    <!-- Contact section ends -->
+    <!-- Footer -->
+    <div class="footer">
+        <h2>Shantosh Kshetri</h2>
+
+        <div class="footer-social">
+            <a href="https://www.instagram.com/shantosh_/" target="_blank"><i class='bx bxl-facebook' ></i></a>
+            <a href="https://twitter.com/ShantoshKshetri?t=ymOiBwS3WQCiphodpidTXQ&s=08" target="_blank"><i class='bx bx-x' ></i></a>
+            <a href="https://www.instagram.com/shantosh_/" target="_blank"><i class='bx bxl-instagram' ></i></a>
+            <a href="https://www.linkedin.com/in/shantosh-kshetri/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
+        </div>
+ 
+    </div>
+    <!-- Copyright -->
+    <div class="copyright">
+        <p> <a href="">Shantosh Kshetri </a> | All Right Reserved.</p>
+    </div>
+ 
+ 
+ 
+    <!-- Link To JS -->
+ <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
